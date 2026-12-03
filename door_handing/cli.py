@@ -26,6 +26,13 @@ def main(argv: list[str] | None = None) -> int:
     im.add_argument("--page", type=int, default=0, help="PDF page index")
     im.add_argument("--overlay", help="write an annotated PNG for review")
     im.add_argument("--json", help="write results to this JSON file")
+    im.add_argument("--tile", dest="tile", action="store_true", default=None, help="always split the sheet into tiles")
+    im.add_argument("--no-tile", dest="tile", action="store_false", help="never tile (shrinks large sheets)")
+    im.add_argument("--tile-size", type=int, default=1800, help="tile edge in px (default 1800)")
+    im.add_argument("--overlap", type=int, default=350,
+                    help="tile overlap in px; must exceed a door symbol plus its tag (default 350)")
+    im.add_argument("--dpi", type=int, default=200, help="PDF render resolution (default 200)")
+    im.add_argument("--workers", type=int, default=4, help="tiles read at once (default 4)")
 
     dx = sub.add_parser("dxf", help="CAD plan (DXF), no model call")
     dx.add_argument("path")
@@ -40,14 +47,21 @@ def main(argv: list[str] | None = None) -> int:
         from .pipeline import check_pairs, evaluate
         from .vision import DEFAULT_REFERENCE_RULE, extract_doors
 
-        extraction, _ = extract_doors(a.path, a.reference_rule or DEFAULT_REFERENCE_RULE, page=a.page)
+        def progress(done: int, total: int) -> None:
+            print(f"  read tile {done}/{total}", file=sys.stderr)
+
+        extraction, _ = extract_doors(
+            a.path, a.reference_rule or DEFAULT_REFERENCE_RULE, page=a.page,
+            tile=a.tile, tile_size=a.tile_size, overlap=a.overlap, dpi=a.dpi,
+            workers=a.workers, on_progress=progress,
+        )
         reports = [evaluate(d, y_axis_up=False) for d in extraction.doors]
         check_pairs(reports)
         rows = [r.to_dict() for r in reports]
         if a.overlay:
             from .overlay import draw_overlay
 
-            draw_overlay(a.path, reports, a.overlay)
+            draw_overlay(a.path, reports, a.overlay, page=a.page, dpi=a.dpi)
     else:
         from .dxf import find_doors
 
