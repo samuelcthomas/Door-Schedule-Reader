@@ -1,0 +1,2564 @@
+[
+ {
+  "door_id": "D001-1",
+  "door_type": "swing",
+  "pair_group": "D001",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    351.0,
+    606.0
+   ],
+   "latch": [
+    351.0,
+    640.0
+   ],
+   "open_tip": [
+    319.0,
+    606.0
+   ],
+   "reference": [
+    310.0,
+    623.0
+   ]
+  },
+  "location": "Main Entrance pair, north leaf",
+  "tile": 5
+ },
+ {
+  "door_id": "D001-2",
+  "door_type": "swing",
+  "pair_group": "D001",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    351.0,
+    675.0
+   ],
+   "latch": [
+    351.0,
+    640.0
+   ],
+   "open_tip": [
+    319.0,
+    675.0
+   ],
+   "reference": [
+    310.0,
+    658.0
+   ]
+  },
+  "location": "Main Entrance pair, south leaf",
+  "tile": 5
+ },
+ {
+  "door_id": "D002",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    355.0,
+    121.0
+   ],
+   "latch": [
+    355.0,
+    193.0
+   ],
+   "open_tip": [
+    430.0,
+    121.0
+   ],
+   "reference": [
+    420.0,
+    157.0
+   ]
+  },
+  "location": "Main Staff Entrance exterior door; outswing",
+  "tile": 7
+ },
+ {
+  "door_id": "D003",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    562.0,
+    236.0
+   ],
+   "latch": [
+    562.0,
+    270.0
+   ],
+   "open_tip": [
+    596.0,
+    236.0
+   ],
+   "reference": [
+    590.0,
+    253.0
+   ]
+  },
+  "location": "Secondary Staff Entrance/Exit",
+  "tile": 4
+ },
+ {
+  "door_id": "D004",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    257.0,
+    120.0
+   ],
+   "latch": [
+    220.0,
+    120.0
+   ],
+   "open_tip": [
+    257.0,
+    84.0
+   ],
+   "reference": [
+    238.0,
+    98.0
+   ]
+  },
+  "location": "Exterior door, north end of Exam Corridor W (confirmed exterior)",
+  "tile": 3
+ },
+ {
+  "door_id": "D007",
+  "door_type": "bifold",
+  "handing": null,
+  "location": "Receiving exterior; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D008b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Courtyard (exterior)",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    743.0,
+    444.0
+   ],
+   "latch": [
+    777.0,
+    444.0
+   ],
+   "open_tip": [
+    743.0,
+    479.0
+   ],
+   "reference": [
+    760.0,
+    500.0
+   ]
+  },
+  "location": "Courtyard door",
+  "tile": 3
+ },
+ {
+  "door_id": "D008d",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Courtyard (exterior)",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    720.0,
+    758.0
+   ],
+   "latch": [
+    688.0,
+    758.0
+   ],
+   "open_tip": [
+    720.0,
+    726.0
+   ],
+   "reference": [
+    704.0,
+    715.0
+   ]
+  },
+  "location": "Courtyard door",
+  "tile": 3
+ },
+ {
+  "door_id": "D013",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Procedure Corridor",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    781.0,
+    341.0
+   ],
+   "latch": [
+    745.0,
+    341.0
+   ],
+   "open_tip": [
+    781.0,
+    378.0
+   ],
+   "reference": [
+    763.0,
+    400.0
+   ]
+  },
+  "location": "Corridor-to-corridor; Procedure Corridor is the more public side",
+  "tile": 3
+ },
+ {
+  "door_id": "D100a",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Corridor (Eye Chart)",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    460.0,
+    590.0
+   ],
+   "latch": [
+    494.0,
+    590.0
+   ],
+   "open_tip": [
+    460.0,
+    556.0
+   ],
+   "reference": [
+    477.0,
+    610.0
+   ]
+  },
+  "location": "Enrollment 100 second door",
+  "tile": 5
+ },
+ {
+  "door_id": "D100b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    452.0,
+    484.0
+   ],
+   "latch": [
+    452.0,
+    520.0
+   ],
+   "open_tip": [
+    487.0,
+    484.0
+   ],
+   "reference": [
+    430.0,
+    502.0
+   ]
+  },
+  "location": "Enrollment 100",
+  "tile": 5
+ },
+ {
+  "door_id": "D101",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    392.0,
+    535.0
+   ],
+   "latch": [
+    392.0,
+    570.0
+   ],
+   "open_tip": [
+    357.0,
+    535.0
+   ],
+   "reference": [
+    415.0,
+    553.0
+   ]
+  },
+  "location": "Exam 1",
+  "tile": 5
+ },
+ {
+  "door_id": "D102",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    392.0,
+    421.0
+   ],
+   "latch": [
+    392.0,
+    456.0
+   ],
+   "open_tip": [
+    357.0,
+    421.0
+   ],
+   "reference": [
+    415.0,
+    438.0
+   ]
+  },
+  "location": "Exam 2",
+  "tile": 5
+ },
+ {
+  "door_id": "D103",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    392.0,
+    307.0
+   ],
+   "latch": [
+    392.0,
+    342.0
+   ],
+   "open_tip": [
+    357.0,
+    307.0
+   ],
+   "reference": [
+    415.0,
+    325.0
+   ]
+  },
+  "location": "Exam 3",
+  "tile": 5
+ },
+ {
+  "door_id": "D104",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    392.0,
+    192.0
+   ],
+   "latch": [
+    392.0,
+    227.0
+   ],
+   "open_tip": [
+    357.0,
+    192.0
+   ],
+   "reference": [
+    415.0,
+    210.0
+   ]
+  },
+  "location": "Exam 4",
+  "tile": 5
+ },
+ {
+  "door_id": "D105",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    392.0,
+    78.0
+   ],
+   "latch": [
+    392.0,
+    112.0
+   ],
+   "open_tip": [
+    357.0,
+    78.0
+   ],
+   "reference": [
+    415.0,
+    95.0
+   ]
+  },
+  "location": "Exam 5",
+  "tile": 5
+ },
+ {
+  "door_id": "D106",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    199.0,
+    723.0
+   ],
+   "latch": [
+    199.0,
+    758.0
+   ],
+   "open_tip": [
+    163.0,
+    723.0
+   ],
+   "reference": [
+    222.0,
+    740.0
+   ]
+  },
+  "location": "Exam 6",
+  "tile": 3
+ },
+ {
+  "door_id": "D107",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    199.0,
+    609.0
+   ],
+   "latch": [
+    199.0,
+    644.0
+   ],
+   "open_tip": [
+    163.0,
+    609.0
+   ],
+   "reference": [
+    222.0,
+    626.0
+   ]
+  },
+  "location": "Exam 7",
+  "tile": 3
+ },
+ {
+  "door_id": "D108",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    199.0,
+    494.0
+   ],
+   "latch": [
+    199.0,
+    529.0
+   ],
+   "open_tip": [
+    163.0,
+    494.0
+   ],
+   "reference": [
+    222.0,
+    511.0
+   ]
+  },
+  "location": "Exam 8",
+  "tile": 3
+ },
+ {
+  "door_id": "D109",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    198.0,
+    374.0
+   ],
+   "latch": [
+    198.0,
+    408.0
+   ],
+   "open_tip": [
+    163.0,
+    374.0
+   ],
+   "reference": [
+    222.0,
+    391.0
+   ]
+  },
+  "location": "Exam 9",
+  "tile": 3
+ },
+ {
+  "door_id": "D110",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    198.0,
+    265.0
+   ],
+   "latch": [
+    198.0,
+    298.0
+   ],
+   "open_tip": [
+    163.0,
+    265.0
+   ],
+   "reference": [
+    222.0,
+    281.0
+   ]
+  },
+  "location": "Exam 10",
+  "tile": 3
+ },
+ {
+  "door_id": "D111",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    198.0,
+    152.0
+   ],
+   "latch": [
+    198.0,
+    186.0
+   ],
+   "open_tip": [
+    163.0,
+    152.0
+   ],
+   "reference": [
+    222.0,
+    169.0
+   ]
+  },
+  "location": "Exam 11",
+  "tile": 3
+ },
+ {
+  "door_id": "D112",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    452.0,
+    382.0
+   ],
+   "latch": [
+    452.0,
+    418.0
+   ],
+   "open_tip": [
+    487.0,
+    382.0
+   ],
+   "reference": [
+    430.0,
+    400.0
+   ]
+  },
+  "location": "Exam 12",
+  "tile": 5
+ },
+ {
+  "door_id": "D113",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    413.0,
+    605.0
+   ],
+   "latch": [
+    413.0,
+    641.0
+   ],
+   "open_tip": [
+    448.0,
+    605.0
+   ],
+   "reference": [
+    390.0,
+    623.0
+   ]
+  },
+  "location": "Exam 13",
+  "tile": 6
+ },
+ {
+  "door_id": "D114",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    413.0,
+    490.0
+   ],
+   "latch": [
+    413.0,
+    525.0
+   ],
+   "open_tip": [
+    448.0,
+    490.0
+   ],
+   "reference": [
+    390.0,
+    508.0
+   ]
+  },
+  "location": "Exam 14",
+  "tile": 6
+ },
+ {
+  "door_id": "D115",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    413.0,
+    375.0
+   ],
+   "latch": [
+    413.0,
+    410.0
+   ],
+   "open_tip": [
+    448.0,
+    375.0
+   ],
+   "reference": [
+    390.0,
+    393.0
+   ]
+  },
+  "location": "Exam 15",
+  "tile": 6
+ },
+ {
+  "door_id": "D116",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    413.0,
+    262.0
+   ],
+   "latch": [
+    413.0,
+    297.0
+   ],
+   "open_tip": [
+    448.0,
+    262.0
+   ],
+   "reference": [
+    390.0,
+    280.0
+   ]
+  },
+  "location": "Exam 16",
+  "tile": 6
+ },
+ {
+  "door_id": "D117",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    413.0,
+    145.0
+   ],
+   "latch": [
+    413.0,
+    181.0
+   ],
+   "open_tip": [
+    448.0,
+    145.0
+   ],
+   "reference": [
+    390.0,
+    163.0
+   ]
+  },
+  "location": "Exam 17",
+  "tile": 6
+ },
+ {
+  "door_id": "D118",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    413.0,
+    35.0
+   ],
+   "latch": [
+    413.0,
+    68.0
+   ],
+   "open_tip": [
+    450.0,
+    35.0
+   ],
+   "reference": [
+    390.0,
+    52.0
+   ]
+  },
+  "location": "Exam 18",
+  "tile": 6
+ },
+ {
+  "door_id": "D119",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    422.0,
+    693.0
+   ],
+   "latch": [
+    422.0,
+    727.0
+   ],
+   "open_tip": [
+    457.0,
+    693.0
+   ],
+   "reference": [
+    398.0,
+    710.0
+   ]
+  },
+  "location": "Exam 19",
+  "tile": 4
+ },
+ {
+  "door_id": "D120",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    422.0,
+    580.0
+   ],
+   "latch": [
+    422.0,
+    615.0
+   ],
+   "open_tip": [
+    457.0,
+    580.0
+   ],
+   "reference": [
+    398.0,
+    597.0
+   ]
+  },
+  "location": "Exam 20",
+  "tile": 4
+ },
+ {
+  "door_id": "D121",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Charting 130 / corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    353.0,
+    492.0
+   ],
+   "latch": [
+    353.0,
+    458.0
+   ],
+   "open_tip": [
+    317.0,
+    492.0
+   ],
+   "reference": [
+    380.0,
+    475.0
+   ]
+  },
+  "location": "Exam 21",
+  "tile": 6
+ },
+ {
+  "door_id": "D122a",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Corridor (Eye Chart)",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    347.0,
+    662.0
+   ],
+   "latch": [
+    315.0,
+    662.0
+   ],
+   "open_tip": [
+    347.0,
+    630.0
+   ],
+   "reference": [
+    331.0,
+    690.0
+   ]
+  },
+  "location": "Enrollment 122 second door",
+  "tile": 6
+ },
+ {
+  "door_id": "D122b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Charting 130 / corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    353.0,
+    558.0
+   ],
+   "latch": [
+    353.0,
+    593.0
+   ],
+   "open_tip": [
+    317.0,
+    558.0
+   ],
+   "reference": [
+    380.0,
+    575.0
+   ]
+  },
+  "location": "Enrollment 122",
+  "tile": 6
+ },
+ {
+  "door_id": "D123a-1",
+  "door_type": "swing",
+  "pair_group": "D123a",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Main Entrance vestibule 001",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    455.0,
+    606.0
+   ],
+   "latch": [
+    455.0,
+    640.0
+   ],
+   "open_tip": [
+    420.0,
+    606.0
+   ],
+   "reference": [
+    400.0,
+    623.0
+   ]
+  },
+  "location": "Vestibule inner pair, north leaf",
+  "tile": 5
+ },
+ {
+  "door_id": "D123a-2",
+  "door_type": "swing",
+  "pair_group": "D123a",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Main Entrance vestibule 001",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    455.0,
+    675.0
+   ],
+   "latch": [
+    455.0,
+    640.0
+   ],
+   "open_tip": [
+    420.0,
+    675.0
+   ],
+   "reference": [
+    400.0,
+    658.0
+   ]
+  },
+  "location": "Vestibule inner pair, south leaf",
+  "tile": 5
+ },
+ {
+  "door_id": "D123b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Main Staff Entrance vestibule 002",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    122.0,
+    120.0
+   ],
+   "latch": [
+    122.0,
+    195.0
+   ],
+   "open_tip": [
+    196.0,
+    122.0
+   ],
+   "reference": [
+    175.0,
+    157.0
+   ]
+  },
+  "location": "Vestibule inner door; arc is faint. Reference = vestibule (approach side), as for D123a",
+  "tile": 7
+ },
+ {
+  "door_id": "D123c",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Entrance-side corridor (south)",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    206.0,
+    601.0
+   ],
+   "latch": [
+    172.0,
+    601.0
+   ],
+   "open_tip": [
+    206.0,
+    637.0
+   ],
+   "reference": [
+    189.0,
+    650.0
+   ]
+  },
+  "location": "Check Out Corridor E; reference = public entrance side",
+  "tile": 6
+ },
+ {
+  "door_id": "D123d",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Entrance Corridor (south)",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    599.0,
+    528.0
+   ],
+   "latch": [
+    633.0,
+    528.0
+   ],
+   "open_tip": [
+    599.0,
+    564.0
+   ],
+   "reference": [
+    616.0,
+    580.0
+   ]
+  },
+  "location": "Check Out Corridor W; reference = public entrance side",
+  "tile": 5
+ },
+ {
+  "door_id": "D124a",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Check Out Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    652.0,
+    369.0
+   ],
+   "latch": [
+    652.0,
+    403.0
+   ],
+   "open_tip": [
+    688.0,
+    369.0
+   ],
+   "reference": [
+    630.0,
+    386.0
+   ]
+  },
+  "location": "Copy",
+  "tile": 5
+ },
+ {
+  "door_id": "D124b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Check Out Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    153.0,
+    437.0
+   ],
+   "latch": [
+    153.0,
+    474.0
+   ],
+   "open_tip": [
+    118.0,
+    437.0
+   ],
+   "reference": [
+    170.0,
+    455.0
+   ]
+  },
+  "location": "Copy",
+  "tile": 6
+ },
+ {
+  "door_id": "D125a",
+  "door_type": "sliding",
+  "handing": null,
+  "location": "Med Recs 125; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D125b",
+  "door_type": "sliding",
+  "handing": null,
+  "location": "Med Recs 125; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D127",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Lab Corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    845.0,
+    200.0
+   ],
+   "latch": [
+    878.0,
+    200.0
+   ],
+   "open_tip": [
+    845.0,
+    236.0
+   ],
+   "reference": [
+    861.0,
+    180.0
+   ]
+  },
+  "location": "Lab 127",
+  "tile": 5
+ },
+ {
+  "door_id": "D129",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Corridor north of Meds",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    325.0,
+    273.0
+   ],
+   "latch": [
+    291.0,
+    273.0
+   ],
+   "open_tip": [
+    325.0,
+    308.0
+   ],
+   "reference": [
+    308.0,
+    250.0
+   ]
+  },
+  "location": "Meds 129",
+  "tile": 6
+ },
+ {
+  "door_id": "D132",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Corridor north of Meds",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    481.0,
+    200.0
+   ],
+   "latch": [
+    515.0,
+    200.0
+   ],
+   "open_tip": [
+    481.0,
+    235.0
+   ],
+   "reference": [
+    498.0,
+    180.0
+   ]
+  },
+  "location": "Meds 132",
+  "tile": 5
+ },
+ {
+  "door_id": "D135a",
+  "door_type": "sliding",
+  "handing": null,
+  "location": "Care Team W / Pod; leaf drawn in wall line; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D135b",
+  "door_type": "sliding",
+  "handing": null,
+  "location": "Care Team E / Pod; leaf drawn in wall line; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D135c",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Lab Corridor",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    997.0,
+    140.0
+   ],
+   "latch": [
+    1031.0,
+    140.0
+   ],
+   "open_tip": [
+    997.0,
+    104.0
+   ],
+   "reference": [
+    1014.0,
+    165.0
+   ]
+  },
+  "location": "Care Team Pod 135",
+  "tile": 5
+ },
+ {
+  "door_id": "D136a",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Lab Corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    640.0,
+    138.0
+   ],
+   "latch": [
+    606.0,
+    138.0
+   ],
+   "open_tip": [
+    610.0,
+    155.0
+   ],
+   "reference": [
+    623.0,
+    170.0
+   ]
+  },
+  "location": "Care Team W 136; outswing",
+  "tile": 5
+ },
+ {
+  "door_id": "D136b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exam Corridor W",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    452.0,
+    58.0
+   ],
+   "latch": [
+    452.0,
+    92.0
+   ],
+   "open_tip": [
+    436.0,
+    88.0
+   ],
+   "reference": [
+    425.0,
+    75.0
+   ]
+  },
+  "location": "Care Team W 136; outswing",
+  "tile": 5
+ },
+ {
+  "door_id": "D137a",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Corridor south of Care Team E",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    166.0,
+    211.0
+   ],
+   "latch": [
+    200.0,
+    211.0
+   ],
+   "open_tip": [
+    194.0,
+    227.0
+   ],
+   "reference": [
+    183.0,
+    240.0
+   ]
+  },
+  "location": "Care Team E 137; outswing",
+  "tile": 6
+ },
+ {
+  "door_id": "D137b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exam Corridor E",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    353.0,
+    131.0
+   ],
+   "latch": [
+    353.0,
+    166.0
+   ],
+   "open_tip": [
+    370.0,
+    160.0
+   ],
+   "reference": [
+    380.0,
+    148.0
+   ]
+  },
+  "location": "Care Team E 137; outswing",
+  "tile": 6
+ },
+ {
+  "door_id": "D138",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    352.0,
+    72.0
+   ],
+   "latch": [
+    352.0,
+    38.0
+   ],
+   "open_tip": [
+    317.0,
+    72.0
+   ],
+   "reference": [
+    375.0,
+    55.0
+   ]
+  },
+  "location": "SUD Office 138",
+  "tile": 6
+ },
+ {
+  "door_id": "D139",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    360.0,
+    745.0
+   ],
+   "latch": [
+    360.0,
+    710.0
+   ],
+   "open_tip": [
+    325.0,
+    745.0
+   ],
+   "reference": [
+    385.0,
+    728.0
+   ]
+  },
+  "location": "APM Office 139",
+  "tile": 4
+ },
+ {
+  "door_id": "D140",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Exam Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    360.0,
+    642.0
+   ],
+   "latch": [
+    360.0,
+    607.0
+   ],
+   "open_tip": [
+    325.0,
+    642.0
+   ],
+   "reference": [
+    385.0,
+    625.0
+   ]
+  },
+  "location": "BH Exam 140",
+  "tile": 4
+ },
+ {
+  "door_id": "D141",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    259.0,
+    762.0
+   ],
+   "latch": [
+    259.0,
+    726.0
+   ],
+   "open_tip": [
+    295.0,
+    762.0
+   ],
+   "reference": [
+    235.0,
+    744.0
+   ]
+  },
+  "location": "JL Office 141",
+  "tile": 3
+ },
+ {
+  "door_id": "D142",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    259.0,
+    660.0
+   ],
+   "latch": [
+    259.0,
+    624.0
+   ],
+   "open_tip": [
+    295.0,
+    660.0
+   ],
+   "reference": [
+    235.0,
+    642.0
+   ]
+  },
+  "location": "WR Office 142",
+  "tile": 3
+ },
+ {
+  "door_id": "D143",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    259.0,
+    555.0
+   ],
+   "latch": [
+    259.0,
+    519.0
+   ],
+   "open_tip": [
+    295.0,
+    555.0
+   ],
+   "reference": [
+    235.0,
+    537.0
+   ]
+  },
+  "location": "BH Exam 143",
+  "tile": 3
+ },
+ {
+  "door_id": "D149",
+  "door_type": "bifold",
+  "handing": null,
+  "location": "Clean 149; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D150",
+  "door_type": "bifold",
+  "handing": null,
+  "location": "Dirty 150; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D151",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Charting / Procedure Corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    381.0,
+    376.0
+   ],
+   "latch": [
+    414.0,
+    376.0
+   ],
+   "open_tip": [
+    381.0,
+    340.0
+   ],
+   "reference": [
+    397.0,
+    400.0
+   ]
+  },
+  "location": "Storage 151",
+  "tile": 3
+ },
+ {
+  "door_id": "D152",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exam Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    293.0,
+    128.0
+   ],
+   "latch": [
+    293.0,
+    163.0
+   ],
+   "open_tip": [
+    257.0,
+    128.0
+   ],
+   "reference": [
+    240.0,
+    146.0
+   ]
+  },
+  "location": "Mechanical 152; outswing into corridor",
+  "tile": 3
+ },
+ {
+  "door_id": "D153",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Procedure Corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    552.0,
+    376.0
+   ],
+   "latch": [
+    586.0,
+    376.0
+   ],
+   "open_tip": [
+    552.0,
+    340.0
+   ],
+   "reference": [
+    569.0,
+    400.0
+   ]
+  },
+  "location": "Procedure Room 153",
+  "tile": 3
+ },
+ {
+  "door_id": "D154",
+  "door_type": "sliding",
+  "handing": null,
+  "location": "Care Management 154; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D155",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Procedure / Staff Corridor",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    630.0,
+    250.0
+   ],
+   "latch": [
+    630.0,
+    218.0
+   ],
+   "open_tip": [
+    598.0,
+    250.0
+   ],
+   "reference": [
+    655.0,
+    234.0
+   ]
+  },
+  "location": "Supply 155",
+  "tile": 3
+ },
+ {
+  "door_id": "D156",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Staff Corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    818.0,
+    198.0
+   ],
+   "latch": [
+    785.0,
+    198.0
+   ],
+   "open_tip": [
+    818.0,
+    162.0
+   ],
+   "reference": [
+    800.0,
+    220.0
+   ]
+  },
+  "location": "Sterilization 156",
+  "tile": 3
+ },
+ {
+  "door_id": "D157",
+  "door_type": "sliding",
+  "handing": null,
+  "location": "Nurse Office 157; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D158",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Charting / corridor",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    120.0,
+    461.0
+   ],
+   "latch": [
+    86.0,
+    461.0
+   ],
+   "open_tip": [
+    120.0,
+    427.0
+   ],
+   "reference": [
+    103.0,
+    485.0
+   ]
+  },
+  "location": "Procedure Room 158",
+  "tile": 4
+ },
+ {
+  "door_id": "D159",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Staff Corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    832.0,
+    198.0
+   ],
+   "latch": [
+    866.0,
+    198.0
+   ],
+   "open_tip": [
+    832.0,
+    162.0
+   ],
+   "reference": [
+    850.0,
+    220.0
+   ]
+  },
+  "location": "IT 159",
+  "tile": 3
+ },
+ {
+  "door_id": "D160a",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Staff Corridor",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    72.0,
+    338.0
+   ],
+   "latch": [
+    72.0,
+    302.0
+   ],
+   "open_tip": [
+    35.0,
+    338.0
+   ],
+   "reference": [
+    45.0,
+    320.0
+   ]
+  },
+  "location": "Electrical 160a; outswing",
+  "tile": 4
+ },
+ {
+  "door_id": "D160b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Corridor by NE Stair",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    285.0,
+    352.0
+   ],
+   "latch": [
+    285.0,
+    316.0
+   ],
+   "open_tip": [
+    321.0,
+    352.0
+   ],
+   "reference": [
+    305.0,
+    334.0
+   ]
+  },
+  "location": "Electrical 160a second door; outswing (confirmed on close-up 8.png)",
+  "tile": 4
+ },
+ {
+  "door_id": "D160c",
+  "door_type": "swing - not drawn",
+  "handing": null,
+  "location": "ATS 160b; swing door confirmed but no leaf/arc on the plan, so handing cannot be read. Get it from the door schedule or ask the architect to add it",
+  "needs_review": true,
+  "review_reasons": [
+   "ATS 160b; swing door confirmed but no leaf/arc on the plan, so handing cannot be read. Get it from the door schedule or ask the architect to add it"
+  ]
+ },
+ {
+  "door_id": "D161",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Charting / corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    218.0,
+    461.0
+   ],
+   "latch": [
+    252.0,
+    461.0
+   ],
+   "open_tip": [
+    218.0,
+    425.0
+   ],
+   "reference": [
+    235.0,
+    485.0
+   ]
+  },
+  "location": "Dirty/Biohaz 161",
+  "tile": 4
+ },
+ {
+  "door_id": "D162",
+  "door_type": "bifold",
+  "handing": null,
+  "location": "Clean 162; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D163",
+  "door_type": "bifold",
+  "handing": null,
+  "location": "Receiving 163; type confirmed by user",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "D164",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Corridor / Charting 145",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    423.0,
+    412.0
+   ],
+   "latch": [
+    423.0,
+    446.0
+   ],
+   "open_tip": [
+    458.0,
+    412.0
+   ],
+   "reference": [
+    400.0,
+    427.0
+   ]
+  },
+  "location": "Staff Break Room 164",
+  "tile": 4
+ },
+ {
+  "door_id": "D165",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Corridor",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    362.0,
+    356.0
+   ],
+   "latch": [
+    362.0,
+    392.0
+   ],
+   "open_tip": [
+    325.0,
+    356.0
+   ],
+   "reference": [
+    385.0,
+    374.0
+   ]
+  },
+  "location": "Staff WC 165",
+  "tile": 4
+ },
+ {
+  "door_id": "D166",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Corridor north of Lab WC",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    147.0,
+    273.0
+   ],
+   "latch": [
+    112.0,
+    273.0
+   ],
+   "open_tip": [
+    147.0,
+    307.0
+   ],
+   "reference": [
+    130.0,
+    250.0
+   ]
+  },
+  "location": "Lab WC 166",
+  "tile": 6
+ },
+ {
+  "door_id": "D167",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Vitals 128 / Check Out Corridor E",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    150.0,
+    428.0
+   ],
+   "latch": [
+    150.0,
+    393.0
+   ],
+   "open_tip": [
+    115.0,
+    428.0
+   ],
+   "reference": [
+    170.0,
+    410.0
+   ]
+  },
+  "location": "Staff WC 167",
+  "tile": 6
+ },
+ {
+  "door_id": "D168",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Vitals 131 / Check Out Corridor W",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    652.0,
+    357.0
+   ],
+   "latch": [
+    652.0,
+    322.0
+   ],
+   "open_tip": [
+    687.0,
+    357.0
+   ],
+   "reference": [
+    630.0,
+    340.0
+   ]
+  },
+  "location": "Staff WC 168",
+  "tile": 5
+ },
+ {
+  "door_id": "D169",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Corridor north of Lab WC",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    656.0,
+    200.0
+   ],
+   "latch": [
+    690.0,
+    200.0
+   ],
+   "open_tip": [
+    656.0,
+    235.0
+   ],
+   "reference": [
+    673.0,
+    180.0
+   ]
+  },
+  "location": "Lab WC 169",
+  "tile": 5
+ },
+ {
+  "door_id": "D170",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Corridor (north)",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    203.0,
+    760.0
+   ],
+   "latch": [
+    170.0,
+    760.0
+   ],
+   "open_tip": [
+    203.0,
+    725.0
+   ],
+   "reference": [
+    187.0,
+    735.0
+   ]
+  },
+  "location": "Women's WC 170; outswing",
+  "tile": 6
+ },
+ {
+  "door_id": "D171",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Corridor (north)",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    244.0,
+    760.0
+   ],
+   "latch": [
+    277.0,
+    760.0
+   ],
+   "open_tip": [
+    244.0,
+    725.0
+   ],
+   "reference": [
+    260.0,
+    735.0
+   ]
+  },
+  "location": "Men's WC 171; outswing",
+  "tile": 6
+ },
+ {
+  "door_id": "D172",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Corridor (north)",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    108.0,
+    310.0
+   ],
+   "latch": [
+    30.0,
+    310.0
+   ],
+   "open_tip": [
+    108.0,
+    390.0
+   ],
+   "reference": [
+    70.0,
+    280.0
+   ]
+  },
+  "location": "ADA WC 172; inswing",
+  "tile": 7
+ },
+ {
+  "door_id": "D173",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Lab Waiting / corridor",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    1005.0,
+    200.0
+   ],
+   "latch": [
+    968.0,
+    200.0
+   ],
+   "open_tip": [
+    977.0,
+    216.0
+   ],
+   "reference": [
+    987.0,
+    180.0
+   ]
+  },
+  "location": "JC 173",
+  "tile": 5
+ },
+ {
+  "door_id": "D174",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Main Staff Entrance 002",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    485.0,
+    760.0
+   ],
+   "latch": [
+    520.0,
+    760.0
+   ],
+   "open_tip": [
+    514.0,
+    742.0
+   ],
+   "reference": [
+    502.0,
+    730.0
+   ]
+  },
+  "location": "Water 174; outswing",
+  "tile": 6
+ },
+ {
+  "door_id": "D300a",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Entrance Corridor",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    590.0,
+    687.0
+   ],
+   "latch": [
+    556.0,
+    687.0
+   ],
+   "open_tip": [
+    590.0,
+    653.0
+   ],
+   "reference": [
+    573.0,
+    660.0
+   ]
+  },
+  "location": "SW Stair 003; outswing into corridor (confirmed on close-up 9.png)",
+  "tile": 5
+ },
+ {
+  "door_id": "D300b",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Corridor by NE Stair",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    290.0,
+    285.0
+   ],
+   "latch": [
+    325.0,
+    285.0
+   ],
+   "open_tip": [
+    290.0,
+    250.0
+   ],
+   "reference": [
+    307.0,
+    305.0
+   ]
+  },
+  "location": "NE Stair 005 (confirmed on close-up 8.png)",
+  "tile": 4
+ }
+]

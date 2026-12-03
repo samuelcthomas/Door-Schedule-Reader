@@ -1,0 +1,411 @@
+{
+ "image_width": 1006,
+ "image_height": 1038,
+ "doors": [
+  {
+   "door_id": "Exam 11",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 135.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 151.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 135.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 143.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 10",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 194.5
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 210.5
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 194.5
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 202.5
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 9",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 250.5
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 266.5
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 250.5
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 258.5
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 8",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 306.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 322.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 306.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 314.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 7",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 364.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 380.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 364.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 372.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 6",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 421.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 437.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 421.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 429.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 5",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 477.5
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 493.5
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 477.5
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 485.5
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 4",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 536.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 552.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 536.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 544.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 3",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 595.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 611.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 595.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 603.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 2",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 650.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 666.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 650.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 658.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 1",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 245.0,
+    "y": 705.0
+   },
+   "latch": {
+    "x": 245.0,
+    "y": 721.0
+   },
+   "open_tip": {
+    "x": 228.0,
+    "y": 705.0
+   },
+   "reference": {
+    "x": 262.0,
+    "y": 713.0
+   },
+   "reference_space": "Exam Corridor W",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "right",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 15",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 778.0,
+    "y": 593.0
+   },
+   "latch": {
+    "x": 778.0,
+    "y": 610.0
+   },
+   "open_tip": {
+    "x": 796.0,
+    "y": 593.0
+   },
+   "reference": {
+    "x": 762.0,
+    "y": 601.5
+   },
+   "reference_space": "Charting / corridor E",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "left",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 14",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 778.0,
+    "y": 651.0
+   },
+   "latch": {
+    "x": 778.0,
+    "y": 668.0
+   },
+   "open_tip": {
+    "x": 796.0,
+    "y": 651.0
+   },
+   "reference": {
+    "x": 762.0,
+    "y": 659.5
+   },
+   "reference_space": "Charting / corridor E",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "left",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 13",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 778.0,
+    "y": 708.0
+   },
+   "latch": {
+    "x": 778.0,
+    "y": 725.0
+   },
+   "open_tip": {
+    "x": 796.0,
+    "y": 708.0
+   },
+   "reference": {
+    "x": 762.0,
+    "y": 716.5
+   },
+   "reference_space": "Charting / corridor E",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "left",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; door tag unreadable at this resolution"
+  },
+  {
+   "door_id": "Exam 21",
+   "door_type": "swing",
+   "pair_group": "",
+   "hinge": {
+    "x": 747.5,
+    "y": 656
+   },
+   "latch": {
+    "x": 747.5,
+    "y": 638.75
+   },
+   "open_tip": {
+    "x": 730,
+    "y": 656
+   },
+   "reference": {
+    "x": 762.0,
+    "y": 647.375
+   },
+   "reference_space": "Charting / corridor E",
+   "reference_reason": "corridor side",
+   "read_hinge_side": "left",
+   "read_swing": "away",
+   "confidence": "medium",
+   "notes": "manual extraction; hinge corrected to south jamb after reading the sharper tiles"
+  }
+ ]
+}
