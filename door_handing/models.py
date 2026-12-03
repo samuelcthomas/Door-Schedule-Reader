@@ -55,7 +55,8 @@ class DoorObservation(BaseModel):
     read_hinge_side: SideRead = Field(description="Your own visual read: standing in the reference space facing the door, are the hinges on your left or right?")
     read_swing: SwingRead = Field(description="Your own visual read: does the leaf swing away from or toward a person standing in the reference space?")
     confidence: Confidence
-    notes: str = Field(description="Anything unusual: obscured arc, overlapping symbols, both sides are rooms, etc.")
+    notes: str = Field(description="Anything unusual: obscured arc, overlapping symbols, both sides are rooms, cut off at the image edge, etc.")
+    anchor: Pt | None = Field(default=None, description="Pixel location of the centre of the door opening. Give it for EVERY door, including sliding/bifold/pocket doors and openings")
 
 
 class PlanExtraction(BaseModel):
