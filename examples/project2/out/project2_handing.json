@@ -1,0 +1,1556 @@
+[
+ {
+  "door_id": "100B.2-W",
+  "door_type": "swing",
+  "pair_group": "100B.2",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior (airside)",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    420.0,
+    208.0
+   ],
+   "latch": [
+    441.0,
+    208.0
+   ],
+   "open_tip": [
+    420.0,
+    190.0
+   ],
+   "reference": [
+    441.0,
+    178.0
+   ]
+  },
+  "location": "Airside vestibule 100B, exterior pair, outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "100B.2-E",
+  "door_type": "swing",
+  "pair_group": "100B.2",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior (airside)",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    462.0,
+    208.0
+   ],
+   "latch": [
+    441.0,
+    208.0
+   ],
+   "open_tip": [
+    462.0,
+    190.0
+   ],
+   "reference": [
+    441.0,
+    178.0
+   ]
+  },
+  "location": "Airside vestibule 100B, exterior pair, outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "100B.1-W",
+  "door_type": "swing",
+  "pair_group": "100B.1",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Vestibule 100B",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    420.0,
+    278.0
+   ],
+   "latch": [
+    441.0,
+    278.0
+   ],
+   "open_tip": [
+    420.0,
+    258.0
+   ],
+   "reference": [
+    441.0,
+    245.0
+   ]
+  },
+  "location": "Vestibule inner pair, swings into vestibule; reference = vestibule (approach from outside)",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "100B.1-E",
+  "door_type": "swing",
+  "pair_group": "100B.1",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Vestibule 100B",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    462.0,
+    278.0
+   ],
+   "latch": [
+    441.0,
+    278.0
+   ],
+   "open_tip": [
+    462.0,
+    258.0
+   ],
+   "reference": [
+    441.0,
+    245.0
+   ]
+  },
+  "location": "Vestibule inner pair, swings into vestibule; reference = vestibule (approach from outside)",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "100A.2-W",
+  "door_type": "swing",
+  "pair_group": "100A.2",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior (landside)",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    263.0,
+    589.0
+   ],
+   "latch": [
+    282.0,
+    589.0
+   ],
+   "open_tip": [
+    263.0,
+    611.0
+   ],
+   "reference": [
+    282.0,
+    622.0
+   ]
+  },
+  "location": "Landside vestibule 100A, exterior pair, outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "100A.2-E",
+  "door_type": "swing",
+  "pair_group": "100A.2",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior (landside)",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    301.0,
+    589.0
+   ],
+   "latch": [
+    282.0,
+    589.0
+   ],
+   "open_tip": [
+    301.0,
+    611.0
+   ],
+   "reference": [
+    282.0,
+    622.0
+   ]
+  },
+  "location": "Landside vestibule 100A, exterior pair, outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "100A.1-W",
+  "door_type": "swing",
+  "pair_group": "100A.1",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Vestibule 100A",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    263.0,
+    518.0
+   ],
+   "latch": [
+    282.0,
+    518.0
+   ],
+   "open_tip": [
+    263.0,
+    540.0
+   ],
+   "reference": [
+    282.0,
+    552.0
+   ]
+  },
+  "location": "Vestibule inner pair, swings into vestibule; reference = vestibule",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "100A.1-E",
+  "door_type": "swing",
+  "pair_group": "100A.1",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Vestibule 100A",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    301.0,
+    518.0
+   ],
+   "latch": [
+    282.0,
+    518.0
+   ],
+   "open_tip": [
+    301.0,
+    540.0
+   ],
+   "reference": [
+    282.0,
+    552.0
+   ]
+  },
+  "location": "Vestibule inner pair, swings into vestibule; reference = vestibule",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "101",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Lobby 100",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    550.0,
+    332.0
+   ],
+   "latch": [
+    530.0,
+    332.0
+   ],
+   "open_tip": [
+    550.0,
+    310.0
+   ],
+   "reference": [
+    540.0,
+    355.0
+   ]
+  },
+  "location": "NSR Shared Office 101",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "113",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Restroom vestibule",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    638.0,
+    348.0
+   ],
+   "latch": [
+    638.0,
+    327.0
+   ],
+   "open_tip": [
+    617.0,
+    348.0
+   ],
+   "reference": [
+    660.0,
+    338.0
+   ]
+  },
+  "location": "Owner Restroom 113",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "111",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Restroom vestibule",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    638.0,
+    352.0
+   ],
+   "latch": [
+    638.0,
+    374.0
+   ],
+   "open_tip": [
+    616.0,
+    352.0
+   ],
+   "reference": [
+    660.0,
+    363.0
+   ]
+  },
+  "location": "Owner Restroom 111",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "114",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Restroom vestibule",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    683.0,
+    348.0
+   ],
+   "latch": [
+    683.0,
+    327.0
+   ],
+   "open_tip": [
+    705.0,
+    348.0
+   ],
+   "reference": [
+    661.0,
+    338.0
+   ]
+  },
+  "location": "Owner Restroom 114",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "112",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Restroom vestibule",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    683.0,
+    352.0
+   ],
+   "latch": [
+    683.0,
+    374.0
+   ],
+   "open_tip": [
+    705.0,
+    352.0
+   ],
+   "reference": [
+    661.0,
+    363.0
+   ]
+  },
+  "location": "Owner Restroom 112",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "120",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 110",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    680.0,
+    407.0
+   ],
+   "latch": [
+    680.0,
+    428.0
+   ],
+   "open_tip": [
+    702.0,
+    407.0
+   ],
+   "reference": [
+    660.0,
+    418.0
+   ]
+  },
+  "location": "Hallway 110 -> Hallway 120; corridor-to-corridor, 110 taken as more public",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "120.1",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    769.0,
+    235.0
+   ],
+   "latch": [
+    797.0,
+    235.0
+   ],
+   "open_tip": [
+    769.0,
+    208.0
+   ],
+   "reference": [
+    783.0,
+    215.0
+   ]
+  },
+  "location": "Exterior door, north end of Hallway 120; outswing into recessed entry",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "140.1-W",
+  "door_type": "swing",
+  "pair_group": "140.1",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Hallway 120",
+  "confidence": "low",
+  "needs_review": true,
+  "review_reasons": [
+   "low extractor confidence: Hallway 120 -> Hallway 140 pair; corridor-to-corridor, 120 taken as reference"
+  ],
+  "points": {
+   "hinge": [
+    762.0,
+    447.0
+   ],
+   "latch": [
+    783.0,
+    447.0
+   ],
+   "open_tip": [
+    762.0,
+    469.0
+   ],
+   "reference": [
+    783.0,
+    425.0
+   ]
+  },
+  "location": "Hallway 120 -> Hallway 140 pair; corridor-to-corridor, 120 taken as reference",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "140.1-E",
+  "door_type": "swing",
+  "pair_group": "140.1",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 120",
+  "confidence": "low",
+  "needs_review": true,
+  "review_reasons": [
+   "low extractor confidence: Hallway 120 -> Hallway 140 pair; corridor-to-corridor, 120 taken as reference"
+  ],
+  "points": {
+   "hinge": [
+    803.0,
+    447.0
+   ],
+   "latch": [
+    783.0,
+    447.0
+   ],
+   "open_tip": [
+    803.0,
+    469.0
+   ],
+   "reference": [
+    783.0,
+    425.0
+   ]
+  },
+  "location": "Hallway 120 -> Hallway 140 pair; corridor-to-corridor, 120 taken as reference",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "S1-1.1",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 120",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    705.0,
+    449.0
+   ],
+   "latch": [
+    685.0,
+    449.0
+   ],
+   "open_tip": [
+    705.0,
+    470.0
+   ],
+   "reference": [
+    695.0,
+    430.0
+   ]
+  },
+  "location": "Stair S1-1 from hallway",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "S1-1.2",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Hallway 115",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    650.0,
+    511.0
+   ],
+   "latch": [
+    629.0,
+    511.0
+   ],
+   "open_tip": [
+    650.0,
+    532.0
+   ],
+   "reference": [
+    640.0,
+    542.0
+   ]
+  },
+  "location": "Stair S1-1 to Hallway 115; outswing from stair",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "142",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 140",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    661.0,
+    570.0
+   ],
+   "latch": [
+    683.0,
+    570.0
+   ],
+   "open_tip": [
+    661.0,
+    548.0
+   ],
+   "reference": [
+    672.0,
+    590.0
+   ]
+  },
+  "location": "Employee RR 142",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "141",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Hallway 140",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    753.0,
+    570.0
+   ],
+   "latch": [
+    731.0,
+    570.0
+   ],
+   "open_tip": [
+    753.0,
+    548.0
+   ],
+   "reference": [
+    742.0,
+    590.0
+   ]
+  },
+  "location": "Employee RR 141",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "143",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 140",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    655.0,
+    600.0
+   ],
+   "latch": [
+    655.0,
+    579.0
+   ],
+   "open_tip": [
+    634.0,
+    600.0
+   ],
+   "reference": [
+    675.0,
+    590.0
+   ]
+  },
+  "location": "Jan 143",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "115.1",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    556.0,
+    582.0
+   ],
+   "latch": [
+    577.0,
+    589.0
+   ],
+   "open_tip": [
+    551.0,
+    600.0
+   ],
+   "reference": [
+    575.0,
+    614.0
+   ]
+  },
+  "location": "Exterior door in curved wall by Jan 143; outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "144",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 140",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    797.0,
+    633.0
+   ],
+   "latch": [
+    783.0,
+    617.0
+   ],
+   "open_tip": [
+    781.0,
+    648.0
+   ],
+   "reference": [
+    806.0,
+    614.0
+   ]
+  },
+  "location": "Elec 144 (diagonal wall)",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "145",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Hallway 140",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    803.0,
+    640.0
+   ],
+   "latch": [
+    818.0,
+    655.0
+   ],
+   "open_tip": [
+    788.0,
+    657.0
+   ],
+   "reference": [
+    830.0,
+    630.0
+   ]
+  },
+  "location": "Telecom 145 (diagonal wall)",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "140.2-N",
+  "door_type": "swing",
+  "pair_group": "140.2",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    968.0,
+    738.0
+   ],
+   "latch": [
+    954.0,
+    753.0
+   ],
+   "open_tip": [
+    981.0,
+    752.0
+   ],
+   "reference": [
+    980.0,
+    785.0
+   ]
+  },
+  "location": "Exterior pair at SE end of Hallway 140; outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "140.2-S",
+  "door_type": "swing",
+  "pair_group": "140.2",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    939.0,
+    768.0
+   ],
+   "latch": [
+    954.0,
+    753.0
+   ],
+   "open_tip": [
+    951.0,
+    781.0
+   ],
+   "reference": [
+    980.0,
+    785.0
+   ]
+  },
+  "location": "Exterior pair at SE end of Hallway 140; outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "FP-N",
+  "door_type": "swing",
+  "pair_group": "FP",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    900.0,
+    808.0
+   ],
+   "latch": [
+    886.0,
+    823.0
+   ],
+   "open_tip": [
+    911.0,
+    821.0
+   ],
+   "reference": [
+    905.0,
+    850.0
+   ]
+  },
+  "location": "Fire Pump 146 exterior pair (no door tag on plan); outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "FP-S",
+  "door_type": "swing",
+  "pair_group": "FP",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    872.0,
+    838.0
+   ],
+   "latch": [
+    886.0,
+    823.0
+   ],
+   "open_tip": [
+    884.0,
+    850.0
+   ],
+   "reference": [
+    905.0,
+    850.0
+   ]
+  },
+  "location": "Fire Pump 146 exterior pair (no door tag on plan); outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "131A",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LHR",
+  "hinge_side": "left",
+  "swing": "toward",
+  "reference_space": "Exterior",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    1038.0,
+    787.0
+   ],
+   "latch": [
+    1063.0,
+    787.0
+   ],
+   "open_tip": [
+    1038.0,
+    812.0
+   ],
+   "reference": [
+    1050.0,
+    830.0
+   ]
+  },
+  "location": "Catering Kitchen 131A exterior door; outswing",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "131.1",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Hallway 130",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    815.0,
+    385.0
+   ],
+   "latch": [
+    842.0,
+    385.0
+   ],
+   "open_tip": [
+    815.0,
+    357.0
+   ],
+   "reference": [
+    830.0,
+    345.0
+   ]
+  },
+  "location": "Kitchen Delivery/Staging 131 from Hallway 130 alcove; swings out of room",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "131.2",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Catering Kitchen 131A",
+  "confidence": "low",
+  "needs_review": true,
+  "review_reasons": [
+   "low extractor confidence: 131 <-> 131A; swings into 131, so 131A taken as approach side"
+  ],
+  "points": {
+   "hinge": [
+    917.0,
+    470.0
+   ],
+   "latch": [
+    890.0,
+    470.0
+   ],
+   "open_tip": [
+    917.0,
+    444.0
+   ],
+   "reference": [
+    903.0,
+    492.0
+   ]
+  },
+  "location": "131 <-> 131A; swings into 131, so 131A taken as approach side",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "132?",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Hallway 130",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    972.0,
+    339.0
+   ],
+   "latch": [
+    972.0,
+    313.0
+   ],
+   "open_tip": [
+    1000.0,
+    339.0
+   ],
+   "reference": [
+    955.0,
+    326.0
+   ]
+  },
+  "location": "Door at east end of Hallway 130 into Cabin Prep 132 (no door tag on plan)",
+  "sheet": "L1"
+ },
+ {
+  "door_id": "210 (balcony)",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RHR",
+  "hinge_side": "right",
+  "swing": "toward",
+  "reference_space": "Exterior Balcony 210",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    271.0,
+    309.0
+   ],
+   "latch": [
+    291.0,
+    309.0
+   ],
+   "open_tip": [
+    271.0,
+    289.0
+   ],
+   "reference": [
+    281.0,
+    284.0
+   ]
+  },
+  "location": "Lobby 200 -> Exterior Balcony 210; outswing. Tag 210 also used for the Hallway 210 door",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "201",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Lobby 200",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    248.0,
+    452.0
+   ],
+   "latch": [
+    248.0,
+    431.0
+   ],
+   "open_tip": [
+    227.0,
+    452.0
+   ],
+   "reference": [
+    270.0,
+    441.0
+   ]
+  },
+  "location": "VIP Family 201",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "202",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Lobby 200",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    248.0,
+    463.0
+   ],
+   "latch": [
+    249.0,
+    484.0
+   ],
+   "open_tip": [
+    230.0,
+    467.0
+   ],
+   "reference": [
+    270.0,
+    474.0
+   ]
+  },
+  "location": "VIP Conference 202",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "203",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Owner Seating 200B",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    443.0,
+    512.0
+   ],
+   "latch": [
+    421.0,
+    512.0
+   ],
+   "open_tip": [
+    443.0,
+    533.0
+   ],
+   "reference": [
+    432.0,
+    495.0
+   ]
+  },
+  "location": "Owner Restroom 203",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "204",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Owner Seating",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    589.0,
+    500.0
+   ],
+   "latch": [
+    570.0,
+    500.0
+   ],
+   "open_tip": [
+    589.0,
+    520.0
+   ],
+   "reference": [
+    580.0,
+    485.0
+   ]
+  },
+  "location": "Shared Sales 204",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "205",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Owner Seating",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    655.0,
+    460.0
+   ],
+   "latch": [
+    635.0,
+    460.0
+   ],
+   "open_tip": [
+    655.0,
+    440.0
+   ],
+   "reference": [
+    645.0,
+    480.0
+   ]
+  },
+  "location": "NSR Office 205",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "210 (hallway)",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Owner Seating",
+  "confidence": "medium",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    661.0,
+    465.0
+   ],
+   "latch": [
+    661.0,
+    487.0
+   ],
+   "open_tip": [
+    683.0,
+    465.0
+   ],
+   "reference": [
+    640.0,
+    476.0
+   ]
+  },
+  "location": "Owner Seating -> Hallway 210. Duplicate tag with balcony door",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "211",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 210",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    665.0,
+    450.0
+   ],
+   "latch": [
+    687.0,
+    450.0
+   ],
+   "open_tip": [
+    665.0,
+    428.0
+   ],
+   "reference": [
+    676.0,
+    470.0
+   ]
+  },
+  "location": "Employee RR 211",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "212",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Hallway 210",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    777.0,
+    445.0
+   ],
+   "latch": [
+    757.0,
+    445.0
+   ],
+   "open_tip": [
+    777.0,
+    424.0
+   ],
+   "reference": [
+    767.0,
+    465.0
+   ]
+  },
+  "location": "Employee RR 212",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "213",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 210",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    783.0,
+    462.0
+   ],
+   "latch": [
+    805.0,
+    462.0
+   ],
+   "open_tip": [
+    783.0,
+    441.0
+   ],
+   "reference": [
+    794.0,
+    480.0
+   ]
+  },
+  "location": "JC/Storage 213",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "214",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Hallway 210",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    840.0,
+    469.0
+   ],
+   "latch": [
+    840.0,
+    491.0
+   ],
+   "open_tip": [
+    862.0,
+    469.0
+   ],
+   "reference": [
+    820.0,
+    480.0
+   ]
+  },
+  "location": "Crew Lounge 214",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "S1-2",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "RH",
+  "hinge_side": "right",
+  "swing": "away",
+  "reference_space": "Hallway 210",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    671.0,
+    500.0
+   ],
+   "latch": [
+    691.0,
+    500.0
+   ],
+   "open_tip": [
+    671.0,
+    522.0
+   ],
+   "reference": [
+    681.0,
+    485.0
+   ]
+  },
+  "location": "Stair S1-2",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "214A",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Crew Lounge 214",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    806.0,
+    573.0
+   ],
+   "latch": [
+    827.0,
+    573.0
+   ],
+   "open_tip": [
+    806.0,
+    553.0
+   ],
+   "reference": [
+    816.0,
+    590.0
+   ]
+  },
+  "location": "Quiet Room 214A",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "214B",
+  "door_type": "swing",
+  "pair_group": "",
+  "handing": "LH",
+  "hinge_side": "left",
+  "swing": "away",
+  "reference_space": "Crew Lounge 214",
+  "confidence": "high",
+  "needs_review": false,
+  "review_reasons": [],
+  "points": {
+   "hinge": [
+    800.0,
+    600.0
+   ],
+   "latch": [
+    800.0,
+    580.0
+   ],
+   "open_tip": [
+    779.0,
+    600.0
+   ],
+   "reference": [
+    820.0,
+    590.0
+   ]
+  },
+  "location": "Quiet Room 214B",
+  "sheet": "L2"
+ },
+ {
+  "door_id": "110A",
+  "door_type": "no door shown",
+  "sheet": "L1",
+  "location": "Stor 110A: no arc or leaf drawn",
+  "needs_review": true,
+  "review_reasons": [
+   "Stor 110A: no arc or leaf drawn"
+  ]
+ },
+ {
+  "door_id": "100E",
+  "door_type": "opening, no leaf",
+  "sheet": "L1",
+  "location": "Recept Stor 100E: tagged opening with no leaf or arc drawn",
+  "needs_review": true,
+  "review_reasons": [
+   "Recept Stor 100E: tagged opening with no leaf or arc drawn"
+  ]
+ },
+ {
+  "door_id": "102",
+  "door_type": "open alcove",
+  "sheet": "L1",
+  "location": "Phone 102: no door",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "100D",
+  "door_type": "open alcove",
+  "sheet": "L1",
+  "location": "Carts 100D: no door",
+  "needs_review": false,
+  "review_reasons": []
+ },
+ {
+  "door_id": "121",
+  "door_type": "open",
+  "sheet": "L1",
+  "location": "Line Service 121: open to Hallway 120, no door",
+  "needs_review": false,
+  "review_reasons": []
+ }
+]
