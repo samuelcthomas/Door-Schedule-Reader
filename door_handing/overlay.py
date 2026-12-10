@@ -8,8 +8,12 @@ from .pipeline import DoorReport
 COLORS = {"hinge": (220, 30, 30), "latch": (30, 90, 220), "open_tip": (20, 160, 60), "reference": (240, 140, 0)}
 
 
-def draw_overlay(image_path: str, reports: list[DoorReport], out_path: str) -> None:
-    img = Image.open(image_path).convert("RGB")
+def draw_overlay(image_path: str, reports: list[DoorReport], out_path: str, page: int = 0, dpi: int = 200) -> None:
+    from pathlib import Path
+
+    from .vision import _load_image
+
+    img = _load_image(Path(image_path), page, dpi).convert("RGB")
     d = ImageDraw.Draw(img)
     r = max(4, round(max(img.size) / 400))
     for rep in reports:
